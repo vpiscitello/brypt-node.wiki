@@ -21,7 +21,7 @@ A Brypt node makes use of a configuration file to describe the settings to be us
 ### Endpoint Configuration Options
 | Key | Type | Supported Options | Required | Description |
 |-----------|-----------|-----------|-----------|-----------|
-| technology | String | Direct, StreamBridge, TCP | Yes | Indicates a communication technology that will be used. |
+| technology | String | TCP | Yes | Indicates a communication technology that will be used. |
 | interface | String | N/A | Yes | Indicates the network interface that will be used for the technology. |
 | binding | String | N/A | Yes | Indicates the binding (e.g. address:port for IP based technologies) that will be used for the serving endpoint. |
 | bootstrap | String | N/A | No | Indicates a default bootstrap entry that may be used when no other peers are cached. |
