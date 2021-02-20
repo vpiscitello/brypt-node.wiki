@@ -30,7 +30,7 @@ A Brypt node makes use of a configuration file to describe the settings to be us
 |-----------|-----------|-----------|-----------|-----------|
 | strategy | String | PQNISTL3 | Yes | Indicates an encryption standard to be used during messaging. |
 | token | String | N/A | Yes | Indicates a token for logically seperating Brypt networks. Support not currently implemented. |
-| authority | String | N/A | No | Indicates a URL for the governing body of the network. |
+| authority | String | N/A | No | Indicates a URL for the governing body of the network. Support not currently implemented. |
 ## Schema
 ```json
 {
