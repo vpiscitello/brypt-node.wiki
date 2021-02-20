@@ -21,14 +21,14 @@ A Brypt node makes use of a configuration file to describe the settings to be us
 ### Endpoint Configuration Options
 | Key | Type | Supported Options | Required | Description |
 |-----------|-----------|-----------|-----------|-----------|
-| technology | String | TCP | Yes | Indicates a communication technology that will be used. |
+| protocol | String | TCP | Yes | Indicates a communication technology that will be used. |
 | interface | String | N/A | Yes | Indicates the network interface that will be used for the technology. |
 | binding | String | N/A | Yes | Indicates the binding (e.g. address:port for IP based technologies) that will be used for the serving endpoint. |
 | bootstrap | String | N/A | No | Indicates a default bootstrap entry that may be used when no other peers are cached. |
 ### Security Configuration Options
 | Key | Type | Supported Options | Required | Description |
 |-----------|-----------|-----------|-----------|-----------|
-| standard | String | N/A | Yes | Indicates an encryption standard to be used during messaging. Support not currently implemented. |
+| strategy | String | PQNISTL3 | Yes | Indicates an encryption standard to be used during messaging. |
 | token | String | N/A | Yes | Indicates a token for logically seperating Brypt networks. Support not currently implemented. |
 | authority | String | N/A | No | Indicates a URL for the governing body of the network. |
 ## Schema
@@ -46,14 +46,14 @@ A Brypt node makes use of a configuration file to describe the settings to be us
     },
     "endpoints": [
         {
-            "technology": "String",
+            "protocol": "String",
             "interface": "String",
             "binding": "String",
             "bootstrap": "String"
         }
     ],
     "security": {
-        "standard": "String",
+        "strategy": "String",
         "token": "String",
         "authority": "String"
     }
